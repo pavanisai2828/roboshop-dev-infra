@@ -6,6 +6,7 @@ module "databases" {
     database_tags={
         purpose="created all database instances in database subnet which is private"
     }
+    mysql_root_password = var.mysql_root_password 
 
 
   
