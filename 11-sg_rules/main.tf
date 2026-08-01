@@ -316,7 +316,7 @@ resource "aws_security_group_rule" "bastion_my_public_ip" {
   from_port         = 22
   to_port           = 22
   protocol          = "tcp"
-  cidr_blocks = ["117.221.108.174/32"]
+  cidr_blocks = ["59.96.19.152/32"]
   #source_security_group_id = local.vpn_sg_id
   security_group_id = local.bastion_sg_id
 }
